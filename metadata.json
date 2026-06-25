@@ -1,0 +1,6 @@
+{
+  "name": "Shagai Fortune & Nomadic Wisdom",
+  "description": "An interactive traditional Mongolian Shagai (ankle bone) fortune telling simulator and nomadic wisdom generator powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
